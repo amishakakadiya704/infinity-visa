@@ -52,7 +52,7 @@ export default function HomePage() {
       <header className="header">
         <div className="container header-inner">
           <a href="#top" className="logo">
-            <span className="logo-mark">NV</span>
+            <span className="logo-mark">IV</span>
             <span>{BUSINESS.name}</span>
           </a>
           <nav className="nav">

@@ -1,4 +1,4 @@
-# N.V VISA International – Enquiry Website
+# Infinity Visa – Enquiry Website
 
 A simple enquiry website for a visa and immigration consultancy.
 
@@ -18,7 +18,7 @@ A simple enquiry website for a visa and immigration consultancy.
 ## Project structure
 
 ```
-nv-visa-international/
+infinity-visa/
 ├── package.json            ← root "dev" script runs server + client together
 ├── client/                 ← React website (port 5174)
 │   ├── vite.config.js      ← proxies /api to http://localhost:5000

@@ -3,13 +3,13 @@
 // Replace the [placeholders] with your real details.
 
 export const BUSINESS = {
-  name: "N.V VISA International",
+  name: "Infinity Visa",
   tagline: "Visa and immigration enquiries",
   phone: "+91 70463 54192", // shown on the page
   phoneLink: "+917046354192", // digits only for click-to-call (leave "" to disable)
   whatsapp: "917046354192", // country code + number, digits only (leave "" to hide the button)
   // First message that appears in WhatsApp (each line break here is a line break in the chat).
-  whatsappMessage: `Hello N.V VISA International,
+  whatsappMessage: `Hello Infinity Visa,
 
 I would like to enquire about your visa services. Kindly guide me on the process, required documents, and fees.
 
