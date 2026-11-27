@@ -14,7 +14,7 @@ export const BUSINESS = {
 I would like to enquire about your visa services. Kindly guide me on the process, required documents, and fees.
 
 Thank you.`,
-  email: "nvvisainternational@gmail.com",
+  email: "infinityvisa@gmail.com",
   address: "Gurukul, Ahmedabad",
   // Optional: paste your exact Google Maps share link here. If left "", a search link is made from the address.
   mapsLink: "",
