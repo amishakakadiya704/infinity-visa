@@ -5,9 +5,9 @@
 export const BUSINESS = {
   name: "Infinity Visa",
   tagline: "Visa and immigration enquiries",
-  phone: "+91 70463 54192", // shown on the page
-  phoneLink: "+917046354192", // digits only for click-to-call (leave "" to disable)
-  whatsapp: "917046354192", // country code + number, digits only (leave "" to hide the button)
+  phone: "+91 12345 67890", // shown on the page
+  phoneLink: "+911234567890", // digits only for click-to-call (leave "" to disable)
+  whatsapp: "911234567890", // country code + number, digits only (leave "" to hide the button)
   // First message that appears in WhatsApp (each line break here is a line break in the chat).
   whatsappMessage: `Hello Infinity Visa,
 
@@ -15,9 +15,9 @@ I would like to enquire about your visa services. Kindly guide me on the process
 
 Thank you.`,
   email: "nvvisainternational@gmail.com",
-  address: "402, Krunesh Business Center 2 (KBC-2), Yogi Chowk, Nana Varachha, Surat",
+  address: "Gurukul, Ahmedabad",
   // Optional: paste your exact Google Maps share link here. If left "", a search link is made from the address.
-  mapsLink: "https://www.google.com/maps/search/?api=1&query=6V7J%2BQMQ%2C%20Yogi%20Chowk%20Ground%2C%20Chikuwadi%2C%20Nana%20Varachha%2C%20Surat%2C%20Gujarat%20395011",
+  mapsLink: "",
   hours: "11:00 AM - 7:00 PM",
 };
 
